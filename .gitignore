@@ -1,0 +1,46 @@
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.prof
+*.pprof
+*.log
+
+# Coverage / test artifacts
+coverage.out
+coverage.txt
+
+# Build directories (if you create them)
+bin/
+dist/
+
+# Secret/env files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# Dependencies / vendor (uncomment if you vendor)
+# /vendor/
+
+# IDEs / editors
+.vscode/
+.idea/
+.cursor/
+.fleet/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Misc
+*.swp
+*.swo
+*~
+
